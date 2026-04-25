@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ফয়সালা — আইন সহজে বুঝুন</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body class="bg-[#F7F4EE] text-[#1B3A2F] antialiased selection:bg-[#C9A84C] selection:text-[#1B3A2F]" style="font-family:'Hind Siliguri','Inter',sans-serif;">
+  <div class="min-h-screen w-full overflow-x-hidden">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-6 sm:py-10">
+      
+      <section class="relative mb-10 sm:mb-14">
+        <div class="absolute inset-y-0 left-0 hidden lg:flex items-stretch">
+          <div class="w-px bg-gradient-to-b from-transparent via-[#D8CEB5] to-transparent"></div>
+        </div>
+        <div class="absolute inset-y-0 right-0 hidden lg:flex items-stretch">
+          <div class="w-px bg-gradient-to-b from-transparent via-[#D8CEB5] to-transparent"></div>
+        </div>
+        <div class="absolute left-0 top-6 hidden lg:block h-2.5 w-2.5 rounded-sm border border-[#D8CEB5] bg-[#F7F4EE] -translate-x-1/2"></div>
+        <div class="absolute left-0 bottom-6 hidden lg:block h-2.5 w-2.5 rounded-sm border border-[#D8CEB5] bg-[#F7F4EE] -translate-x-1/2"></div>
+        <div class="absolute right-0 top-6 hidden lg:block h-2.5 w-2.5 rounded-sm border border-[#D8CEB5] bg-[#F7F4EE] translate-x-1/2"></div>
+        <div class="absolute right-0 bottom-6 hidden lg:block h-2.5 w-2.5 rounded-sm border border-[#D8CEB5] bg-[#F7F4EE] translate-x-1/2"></div>
+
+        <div class="flex items-center justify-between mb-6">
+          <div class="inline-flex items-center gap-3">
+            <div class="h-11 w-11 rounded-2xl bg-[#1B3A2F] flex items-center justify-center shadow-[0_8px_30px_rgba(27,58,47,0.18)]" style="background-image:linear-gradient(180deg,#214538,#173228);">
+              <div class="h-9 w-9 rounded-xl border border-[#C9A84C]/40 flex items-center justify-center">
+                <iconify-icon icon="solar:scale-linear" width="20" height="20" style="color:#C9A84C;"></iconify-icon>
+              </div>
+            </div>
+            <div>
+              <p class="text-xs text-[#6C6257] uppercase tracking-[0.18em]">Faisala</p>
+              <h1 class="text-xl sm:text-2xl tracking-tight text-[#1B3A2F] font-semibold">ফয়সালা</h1>
+            </div>
+          </div>
+          <div class="inline-flex items-center gap-2 rounded-full border border-[#D8CEB5] bg-white/80 px-3 py-2 shadow-[0_4px_18px_rgba(27,58,47,0.05)] backdrop-blur">
+            <span class="h-2 w-2 rounded-full bg-[#2E6B4F]"></span>
+            <span class="text-xs text-[#4A4035]">বাংলাদেশের জন্য</span>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 xl:grid-cols-[1.05fr_1fr] gap-8 xl:gap-10 items-start">
+          <div class="max-w-2xl">
+            <div class="inline-flex items-center gap-2 rounded-full border border-[#E7DDC7] bg-[#FBF8F2] px-3 py-2 mb-4">
+              <iconify-icon icon="solar:shield-check-linear" width="16" height="16" style="color:#1B3A2F;"></iconify-icon>
+              <span class="text-xs text-[#4A4035]">সহজ বাংলা · বিশ্বস্ত দিকনির্দেশনা · পরবর্তী পদক্ষেপ পরিষ্কার</span>
+            </div>
+            <h2 class="reveal-text text-4xl sm:text-5xl lg:text-6xl tracking-tight leading-tight text-[#1B3A2F] font-semibold max-w-xl">
+              আইন বুঝুন সহজ ভাষায়, নিজের সমস্যার পথ খুঁজুন।
+            </h2>
+            <p class="mt-4 text-sm sm:text-base leading-7 text-[#4A4035] max-w-xl">
+              ফয়সালা এমন একটি মোবাইল অভিজ্ঞতা যেখানে আপনি বাংলায় কথা বলে আইনি সমস্যা বুঝতে পারবেন, দলিল স্ক্যান করে সহজ ব্যাখ্যা পাবেন, প্রয়োজন হলে দলিল তৈরি করবেন এবং যাচাইকৃত উকিলের সাথে কথা বলবেন।
+            </p>
+
+            <div class="mt-6 flex flex-wrap gap-3">
+              <a href="#screens" class="inline-flex items-center justify-center min-h-11 rounded-2xl px-5 py-3 text-sm font-medium text-[#1B3A2F] shadow-[0_10px_30px_rgba(201,168,76,0.22)]" style="background:linear-gradient(180deg,#D6B663 0%,#C9A84C 100%);">
+                ডেমো স্ক্রিন দেখুন
+              </a>
+              <a href="#features" class="inline-flex items-center justify-center min-h-11 rounded-2xl border text-sm font-medium px-5 py-3 bg-white/90 text-[#1B3A2F]" style="border-image:linear-gradient(135deg,rgba(27,58,47,0.28),rgba(201,168,76,0.45)) 1;">
+                কীভাবে কাজ করে
+              </a>
+            </div>
+
+            <div class="mt-6 grid grid-cols-3 gap-3 max-w-lg">
+              <div class="rounded-2xl p-[1px]" style="background:linear-gradient(135deg,rgba(201,168,76,0.55),rgba(27,58,47,0.12));">
+                <div class="rounded-2xl bg-[#FCFAF5] p-4 h-full">
+                  <p class="text-xl tracking-tight font-semibold text-[#1B3A2F]">৫টি</p>
+                  <p class="text-xs text-[#6C6257] mt-1">মূল সুবিধা</p>
+                </div>
+              </div>
+              <div class="rounded-2xl p-[1px]" style="background:linear-gradient(135deg,rgba(201,168,76,0.55),rgba(27,58,47,0.12));">
+                <div class="rounded-2xl bg-[#FCFAF5] p-4 h-full">
+                  <p class="text-xl tracking-tight font-semibold text-[#1B3A2F]">১০+</p>
+                  <p class="text-xs text-[#6C6257] mt-1">দলিল টেমপ্লেট</p>
+                </div>
+              </div>
+              <div class="rounded-2xl p-[1px]" style="background:linear-gradient(135deg,rgba(201,168,76,0.55),rgba(27,58,47,0.12));">
+                <div class="rounded-2xl bg-[#FCFAF5] p-4 h-full">
+                  <p class="text-xl tracking-tight font-semibold text-[#1B3A2F]">বাংলা</p>
+                  <p class="text-xs text-[#6C6257] mt-1">ভয়েস-প্রথম</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div id="screens" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-2 gap-5 justify-items-center">
+            
+            <div class="w-full max-w-[24rem] rounded-[2rem] p-[1px] shadow-[0_25px_80px_rgba(27,58,47,0.14)]" style="background:linear-gradient(160deg,rgba(201,168,76,0.7),rgba(255,255,255,0.35),rgba(27,58,47,0.18));">
+              <div class="rounded-[2rem] bg-[#FFFDF9] p-3">
+                <div class="rounded-[1.75rem] overflow-hidden border border-[#ECE3CF] bg-[#F7F4EE]">
+                  <div class="px-4 pt-3 pb-2 bg-[#FFFDF9]">
+                    <div class="mx-auto mb-3 h-1.5 w-20 rounded-full bg-[#1B3A2F]/15"></div>
+                    <div class="flex items-center justify-between">
+                      <div>
+                        <p class="text-xs text-[#7C746B]">হোম</p>
+                        <p class="text-lg font-medium text-[#1B3A2F]">আজ কী করতে চান?</p>
+                      </div>
+                      <div class="h-10 w-10 rounded-full overflow-hidden border border-white shadow-sm">
+                        <img src="https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/3186f9ea-5f5a-49f7-8fcf-568ad52f515e_3840w.webp" alt="ব্যবহারকারী" class="h-full w-full object-cover">
+                      </div>
+                    </div>
+                    <div class="mt-3 rounded-2xl bg-[#1B3A2F] p-4 text-[#F7F4EE]" style="background-image:linear-gradient(135deg,#1B3A2F 0%,#254D3E 100%);">
+                      <div class="flex items-start justify-between gap-3">
+                        <div>
+                          <p class="text-xs uppercase tracking-[0.16em] text-[#C9A84C]/80">ফয়সালা</p>
+                          <p class="text-base font-medium mt-1">আপনার সমস্যার ফয়সালা হোক</p>
+                          <p class="text-xs leading-6 text-[#E8E0CF] mt-1">বাংলায় বলুন, দলিল স্ক্যান করুন, পরবর্তী পদক্ষেপ বুঝুন।</p>
+                        </div>
+                        <div class="h-11 w-11 rounded-2xl bg-[#C9A84C]/15 border border-[#C9A84C]/30 flex items-center justify-center">
+                          <iconify-icon icon="solar:shield-user-linear" width="20" height="20" style="color:#C9A84C;"></iconify-icon>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="px-4 pb-4 space-y-3">
+                    <div class="grid grid-cols-2 gap-3">
+                      <div class="rounded-2xl bg-white p-4 border border-[#E8DFCD] min-h-[7.25rem]">
+                        <div class="h-10 w-10 rounded-2xl bg-[#E1F5EE] flex items-center justify-center">
+                          <iconify-icon icon="solar:chat-round-call-linear" width="20" height="20" style="color:#085041;"></iconify-icon>
+                        </div>
+                        <p class="text-sm font-medium mt-3 text-[#1B3A2F]">আইনি কথোপকথন</p>
+                        <p class="text-xs leading-5 text-[#6C6257] mt-1">কথা বলে জেনে নিন কী করবেন</p>
+                      </div>
+                      <div class="rounded-2xl bg-white p-4 border border-[#E8DFCD] min-h-[7.25rem]">
+                        <div class="h-10 w-10 rounded-2xl bg-[#FAEEDA] flex items-center justify-center">
+                          <iconify-icon icon="solar:document-text-linear" width="20" height="20" style="color:#633806;"></iconify-icon>
+                        </div>
+                        <p class="text-sm font-medium mt-3 text-[#1B3A2F]">দলিল তৈরি</p>
+                        <p class="text-xs leading-5 text-[#6C6257] mt-1">চুক্তিপত্র, হলফনামা, নোটিশ</p>
+                      </div>
+                      <div class="rounded-2xl bg-white p-4 border border-[#E8DFCD] min-h-[7.25rem]">
+                        <div class="h-10 w-10 rounded-2xl bg-[#E6F1FB] flex items-center justify-center">
+                          <iconify-icon icon="solar:scanner-linear" width="20" height="20" style="color:#0C447C;"></iconify-icon>
+                        </div>
+                        <p class="text-sm font-medium mt-3 text-[#1B3A2F]">OCR স্ক্যান</p>
+                        <p class="text-xs leading-5 text-[#6C6257] mt-1">দলিল বুঝুন সহজ ভাষায়</p>
+                      </div>
+                      <div class="rounded-2xl bg-white p-4 border border-[#E8DFCD] min-h-[7.25rem]">
+                        <div class="h-10 w-10 rounded-2xl bg-[#FAECE7] flex items-center justify-center">
+                          <iconify-icon icon="solar:user-hands-linear" width="20" height="20" style="color:#712B13;"></iconify-icon>
+                        </div>
+                        <p class="text-sm font-medium mt-3 text-[#1B3A2F]">উকিল বুকিং</p>
+                        <p class="text-xs leading-5 text-[#6C6257] mt-1">যাচাইকৃত আইনজীবীর সাথে কথা</p>
+                      </div>
+                    </div>
+
+                    <div class="rounded-2xl bg-[#FBF8F2] border border-[#E8DFCD] p-4">
+                      <div class="flex items-center justify-between gap-3">
+                        <div>
+                          <p class="text-sm font-medium text-[#1B3A2F]">আজকের দ্রুত শুরু</p>
+                          <p class="text-xs text-[#6C6257] mt-1">সবচেয়ে বেশি ব্যবহার: ভাড়াটিয়া সমস্যা</p>
+                        </div>
+                        <span class="rounded-full bg-[#E1F5EE] px-3 py-1 text-xs text-[#085041]">জনপ্রিয়</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="border-t border-[#E8DFCD] bg-[#FFFDF9] px-3 py-2">
+                    <div class="grid grid-cols-4 gap-1 text-center">
+                      <div class="rounded-xl bg-[#F2E8D1] py-2">
+                        <iconify-icon icon="solar:home-2-linear" width="18" height="18" style="color:#1B3A2F;"></iconify-icon>
+                        <p class="text-xs mt-1 text-[#1B3A2F]">হোম</p>
+                      </div>
+                      <div class="py-2">
+                        <iconify-icon icon="solar:chat-round-linear" width="18" height="18" style="color:#7C746B;"></iconify-icon>
+                        <p class="text-xs mt-1 text-[#7C746B]">চ্যাট</p>
+                      </div>
+                      <div class="py-2">
+                        <iconify-icon icon="solar:document-add-linear" width="18" height="18" style="color:#7C746B;"></iconify-icon>
+                        <p class="text-xs mt-1 text-[#7C746B]">দলিল</p>
+                      </div>
+                      <div class="py-2">
+                        <iconify-icon icon="solar:user-linear" width="18" height="18" style="color:#7C746B;"></iconify-icon>
+                        <p class="text-xs mt-1 text-[#7C746B]">প্রোফাইল</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <p class="text-center text-xs text-[#6C6257] mt-3">স্ক্রিন ১ · হোম ড্যাশবোর্ড</p>
+              </div>
+            </div>
+
+            <div class="w-full max-w-[24rem] rounded-[2rem] p-[1px] shadow-[0_25px_80px_rgba(27,58,47,0.14)]" style="background:linear-gradient(160deg,rgba(201,168,76,0.7),rgba(255,255,255,0.35),rgba(27,58,47,0.18));">
+              <div class="rounded-[2rem] bg-[#FFFDF9] p-3">
+                <div class="rounded-[1.75rem] overflow-hidden border border-[#ECE3CF] bg-[#F7F4EE]">
+                  <div class="px-4 pt-3 pb-2 bg-[#FFFDF9]">
+                    <div class="mx-auto mb-3 h-1.5 w-20 rounded-full bg-[#1B3A2F]/15"></div>
+                    <div class="flex items-center justify-between">
+                      <div class="inline-flex items-center gap-3">
+                        <button class="h-10 w-10 rounded-full bg-[#F7F4EE] border border-[#E8DFCD] flex items-center justify-center" aria-label="পেছনে">
+                          <iconify-icon icon="solar:arrow-left-linear" width="18" height="18" style="color:#1B3A2F;"></iconify-icon>
+                        </button>
+                        <div>
+                          <p class="text-xs text-[#7C746B]">আইনি কথোপকথন</p>
+                          <p class="text-base font-medium text-[#1B3A2F]">আপনার সমস্যা বলুন</p>
+                        </div>
+                      </div>
+                      <div class="rounded-full bg-[#E1F5EE] px-3 py-1 text-xs text-[#085041]">জমি/ভাড়া</div>
+                    </div>
+                  </div>
+
+                  <div class="px-4 pb-28 space-y-3">
+                    <div class="flex justify-start">
+                      <div class="max-w-[82%] rounded-[1.25rem] rounded-bl-md bg-[#E1F5EE] px-4 py-3">
+                        <p class="text-xs leading-6 text-[#085041]">আপনার আইনি সমস্যা বাংলায় বলুন বা লিখুন। আমি সহজ ভাষায় বুঝিয়ে দেব।</p>
+                      </div>
+                    </div>
+
+                    <div class="flex justify-end">
+                      <div class="max-w-[82%] rounded-[1.25rem] rounded-br-md bg-white border border-[#E8DFCD] px-4 py-3">
+                        <p class="text-xs leading-6 text-[#1B3A2F]">আমার বাড়িওয়ালা আমাকে না বলে বাসা ছাড়তে বলছে। আমি কী করতে পারি?</p>
+                      </div>
+                    </div>
+
+                    <div class="flex justify-start">
+                      <div class="max-w-[88%] rounded-[1.25rem] rounded-bl-md bg-[#E1F5EE] px-4 py-3">
+                        <p class="text-xs leading-6 text-[#085041]">
+                          আপনি ভাড়াটিয়া হলে হঠাৎ উচ্ছেদ করা যায় না। বাড়িভাড়া নিয়ন্ত্রণ আইন ১৯৯১ অনুযায়ী নির্দিষ্ট কারণ ও প্রক্রিয়া লাগে। প্রথমে ভাড়ার রসিদ, চুক্তি ও নোটিশ আছে কি না সংগ্রহ করুন। দরকার হলে থানায় সাধারণ ডায়েরি বা আইনজীবীর মাধ্যমে নোটিশ পাঠাতে পারেন।
+                        </p>
+                        <div class="mt-3 flex flex-wrap gap-2">
+                          <span class="rounded-full bg-white/80 px-3 py-1 text-xs text-[#085041]">দলিল তৈরি করুন</span>
+                          <span class="rounded-full bg-white/80 px-3 py-1 text-xs text-[#085041]">সরকারি পদক্ষেপ</span>
+                          <span class="rounded-full bg-white/80 px-3 py-1 text-xs text-[#085041]">উকিল বুক করুন</span>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="rounded-2xl border border-[#E8DFCD] bg-[#FFFDF9] p-4">
+                      <div class="flex items-center gap-3">
+                        <div class="h-9 w-9 rounded-xl bg-[#FAEEDA] flex items-center justify-center">
+                          <iconify-icon icon="solar:speaker-linear" width="18" height="18" style="color:#633806;"></iconify-icon>
+                        </div>
+                        <div>
+                          <p class="text-sm font-medium text-[#1B3A2F]">ভয়েসে শুনুন</p>
+                          <p class="text-xs text-[#6C6257]">অশিক্ষিত বা কম পড়া ব্যবহারকারীদের জন্যও উপযোগী</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="absolute"></div>
+                  <div class="sticky bottom-0 left-0 right-0 border-t border-[#E8DFCD] bg-[#FFFDF9] px-4 py-3">
+                    <div class="flex items-center gap-3">
+                      <button class="h-12 w-12 shrink-0 rounded-full bg-[#1B3A2F] shadow-[0_14px_30px_rgba(27,58,47,0.24)] flex items-center justify-center" aria-label="কথা বলুন">
+                        <iconify-icon icon="solar:microphone-3-linear" width="20" height="20" style="color:#C9A84C;"></iconify-icon>
+                      </button>
+                      <div class="flex-1 min-h-12 rounded-full border border-[#E8DFCD] bg-[#F7F4EE] px-4 flex items-center justify-between">
+                        <span class="text-xs text-[#7C746B]">এখানে লিখুন...</span>
+                        <iconify-icon icon="solar:paperclip-linear" width="18" height="18" style="color:#7C746B;"></iconify-icon>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <p class="text-center text-xs text-[#6C6257] mt-3">স্ক্রিন ২ · আইনি কথোপকথন</p>
+              </div>
+            </div>
+
+            <div class="w-full max-w-[24rem] rounded-[2rem] p-[1px] shadow-[0_25px_80px_rgba(27,58,47,0.14)]" style="background:linear-gradient(160deg,rgba(201,168,76,0.7),rgba(255,255,255,0.35),rgba(27,58,47,0.18));">
+              <div class="rounded-[2rem] bg-[#FFFDF9] p-3">
+                <div class="rounded-[1.75rem] overflow-hidden border border-[#ECE3CF] bg-[#F7F4EE]">
+                  <div class="px-4 pt-3 pb-2 bg-[#FFFDF9]">
+                    <div class="mx-auto mb-3 h-1.5 w-20 rounded-full bg-[#1B3A2F]/15"></div>
+                    <div class="flex items-center justify-between">
+                      <div class="inline-flex items-center gap-3">
+                        <button class="h-10 w-10 rounded-full bg-[#F7F4EE] border border-[#E8DFCD] flex items-center justify-center" aria-label="পেছনে">
+                          <iconify-icon icon="solar:arrow-left-linear" width="18" height="18" style="color:#1B3A2F;"></iconify-icon>
+                        </button>
+                        <div>
+                          <p class="text-xs text-[#7C746B]">OCR স্ক্যান</p>
+                          <p class="text-base font-medium text-[#1B3A2F]">দলিল বুঝুন সহজে</p>
+                        </div>
+                      </div>
+                      <button class="h-10 w-10 rounded-full bg-[#F7F4EE] border border-[#E8DFCD] flex items-center justify-center" aria-label="আপলোড">
+                        <iconify-icon icon="solar:gallery-linear" width="18" height="18" style="color:#1B3A2F;"></iconify-icon>
+                      </button>
+                    </div>
+                  </div>
+
+                  <div class="px-4 pb-24">
+                    <div class="rounded-[1.5rem] overflow-hidden bg-[#1B3A2F] relative border border-[#2D5547]">
+                      <img src="https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/75134536-4198-40bf-9944-315511fe8c0b_3840w.jpg" alt="স্ক্যান ব্যাকগ্রাউন্ড" class="h-64 w-full object-cover opacity-35">
+                      <div class="absolute inset-0 flex items-center justify-center">
+                        <div class="h-40 w-[78%] rounded-3xl border-2 border-dashed border-[#C9A84C] bg-transparent shadow-[0_0_0_9999px_rgba(27,58,47,0.18)]"></div>
+                      </div>
+                      <div class="absolute left-4 top-4 rounded-full bg-black/20 px-3 py-1 text-xs text-[#F7F4EE] backdrop-blur">দলিল ফ্রেমে ধরুন</div>
+                    </div>
+
+                    <div class="mt-4 rounded-2xl bg-[#FCEBEB] border border-[#F3C8C8] p-4">
+                      <div class="flex items-start gap-3">
+                        <div class="h-10 w-10 rounded-xl bg-white/70 flex items-center justify-center">
+                          <iconify-icon icon="solar:danger-triangle-linear" width="20" height="20" style="color:#8B1A1A;"></iconify-icon>
+                        </div>
+                        <div>
+                          <div class="flex items-center gap-2">
+                            <p class="text-sm font-medium text-[#791F1F]">অতি জরুরি</p>
+                            <span class="rounded-full bg-white/70 px-2 py-1 text-xs text-[#791F1F]">লাল সতর্কতা</span>
+                          </div>
+                          <p class="text-xs leading-6 text-[#791F1F] mt-1">এটি আদালতের সমন হতে পারে। হাজিরার সম্ভাব্য তারিখ: ২০ এপ্রিল। বিলম্ব না করে বিস্তারিত পড়ুন।</p>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="mt-3 rounded-2xl bg-white border border-[#E8DFCD] p-4">
+                      <p class="text-sm font-medium text-[#1B3A2F]">সহজ ব্যাখ্যা</p>
+                      <p class="text-xs leading-6 text-[#4A4035] mt-2">
+                        এই কাগজে আদালতে উপস্থিত হওয়ার নির্দেশ থাকতে পারে। কাগজে যে মামলা নম্বর, তারিখ ও আদালতের নাম আছে সেগুলো যাচাই করুন। যদি আপনার নামে নোটিশ হয়, দ্রুত একজন আইনজীবীর পরামর্শ নিন।
+                      </p>
+                      <div class="mt-3 flex flex-wrap gap-2">
+                        <span class="rounded-full bg-[#F7F4EE] px-3 py-1 text-xs text-[#4A4035]">তারিখ ক্যালেন্ডারে রাখুন</span>
+                        <span class="rounded-full bg-[#F7F4EE] px-3 py-1 text-xs text-[#4A4035]">উকিল দেখুন</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="sticky bottom-0 border-t border-[#E8DFCD] bg-[#FFFDF9] px-4 py-3">
+                    <button class="w-full min-h-12 rounded-2xl text-sm font-medium text-[#1B3A2F] shadow-[0_10px_30px_rgba(201,168,76,0.22)]" style="background:linear-gradient(180deg,#D6B663 0%,#C9A84C 100%);">
+                      স্ক্যান বিশ্লেষণ শুরু করুন
+                    </button>
+                  </div>
+                </div>
+                <p class="text-center text-xs text-[#6C6257] mt-3">স্ক্রিন ৩ · দলিল স্ক্যান ও ঝুঁকি বিশ্লেষণ</p>
+              </div>
+            </div>
+
+            <div class="w-full max-w-[24rem] rounded-[2rem] p-[1px] shadow-[0_25px_80px_rgba(27,58,47,0.14)]" style="background:linear-gradient(160deg,rgba(201,168,76,0.7),rgba(255,255,255,0.35),rgba(27,58,47,0.18));">
+              <div class="rounded-[2rem] bg-[#FFFDF9] p-3">
+                <div class="rounded-[1.75rem] overflow-hidden border border-[#ECE3CF] bg-[#F7F4EE]">
+                  <div class="px-4 pt-3 pb-2 bg-[#FFFDF9]">
+                    <div class="mx-auto mb-3 h-1.5 w-20 rounded-full bg-[#1B3A2F]/15"></div>
+                    <div class="flex items-center justify-between">
+                      <div class="inline-flex items-center gap-3">
+                        <button class="h-10 w-10 rounded-full bg-[#F7F4EE] border border-[#E8DFCD] flex items-center justify-center" aria-label="পেছনে">
+                          <iconify-icon icon="solar:arrow-left-linear" width="18" height="18" style="color:#1B3A2F;"></iconify-icon>
+                        </button>
+                        <div>
+                          <p class="text-xs text-[#7C746B]">উকিল বুকিং</p>
+                          <p class="text-base font-medium text-[#1B3A2F]">বিশেষজ্ঞ আইনজীবী</p>
+                        </div>
+                      </div>
+                      <button class="h-10 w-10 rounded-full bg-[#F7F4EE] border border-[#E8DFCD] flex items-center justify-center" aria-label="ফিল্টার">
+                        <iconify-icon icon="solar:tuning-2-linear" width="18" height="18" style="color:#1B3A2F;"></iconify-icon>
+                      </button>
+                    </div>
+                  </div>
+
+                  <div class="px-4 pb-24">
+                    <div class="flex gap-2 overflow-x-auto pb-1">
+                      <span class="shrink-0 rounded-full bg-[#1B3A2F] px-4 py-2 text-xs text-[#F7F4EE]">জমি আইন</span>
+                      <span class="shrink-0 rounded-full bg-white border border-[#E8DFCD] px-4 py-2 text-xs text-[#4A4035]">পারিবারিক</span>
+                      <span class="shrink-0 rounded-full bg-white border border-[#E8DFCD] px-4 py-2 text-xs text-[#4A4035]">ভাড়াটিয়া</span>
+                      <span class="shrink-0 rounded-full bg-white border border-[#E8DFCD] px-4 py-2 text-xs text-[#4A4035]">ফৌজদারি</span>
+                    </div>
+
+                    <div class="mt-4 space-y-3">
+                      <div class="rounded-2xl bg-white border border-[#E8DFCD] p-4">
+                        <div class="flex items-start gap-3">
+                          <img src="https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/eca707cc-a5b7-439a-b4fd-247f6106c2e1_1600w.jpg" alt="অ্যাডভোকেট আরিফ খান" class="h-14 w-14 rounded-2xl object-cover">
+                          <div class="flex-1">
+                            <div class="flex items-center justify-between gap-2">
+                              <div>
+                                <p class="text-sm font-medium text-[#1B3A2F]">অ্যাড. আরিফ খান</p>
+                                <p class="text-xs text-[#6C6257]">জমি আইন · ৮ বছরের অভিজ্ঞতা</p>
+                              </div>
+                              <span class="rounded-full bg-[#E1F5EE] px-2 py-1 text-xs text-[#085041]">যাচাইকৃত</span>
+                            </div>
+                            <div class="mt-3 flex items-center justify-between">
+                              <div class="flex items-center gap-1 text-[#C9A84C]">
+                                <iconify-icon icon="solar:star-linear" width="16" height="16"></iconify-icon>
+                                <span class="text-xs text-[#4A4035]">4.8</span>
+                              </div>
+                              <p class="text-sm font-medium text-[#1B3A2F]">৳৩০০/সেশন</p>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="rounded-2xl bg-white border border-[#E8DFCD] p-4">
+                        <div class="flex items-start gap-3">
+                          <img src="https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/77415a2e-dcbc-4748-a29d-fced4821881a_1600w.jpg" alt="অ্যাডভোকেট সালমা রহমান" class="h-14 w-14 rounded-2xl object-cover">
+                          <div class="flex-1">
+                            <div class="flex items-center justify-between gap-2">
+                              <div>
+                                <p class="text-sm font-medium text-[#1B3A2F]">অ্যাড. সালমা রহমান</p>
+                                <p class="text-xs text-[#6C6257]">পারিবারিক ও সম্পত্তি আইন</p>
+                              </div>
+                              <span class="rounded-full bg-[#E6F1FB] px-2 py-1 text-xs text-[#0C447C]">NLASO</span>
+                            </div>
+                            <div class="mt-3 flex items-center justify-between">
+                              <div class="flex items-center gap-1 text-[#C9A84C]">
+                                <iconify-icon icon="solar:star-linear" width="16" height="16"></iconify-icon>
+                                <span class="text-xs text-[#4A4035]">4.9</span>
+                              </div>
+                              <p class="text-sm font-medium text-[#1B3A2F]">৳৫০০/সেশন</p>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="mt-4 rounded-2xl bg-[#FBF8F2] border border-[#E8DFCD] p-4">
+                      <p class="text-sm font-medium text-[#1B3A2F]">বিশ্বাসের কারণ</p>
+                      <ul class="mt-2 space-y-2">
+                        <li class="flex items-center gap-2 text-xs text-[#4A4035]">
+                          <iconify-icon icon="solar:check-circle-linear" width="16" height="16" style="color:#2E6B4F;"></iconify-icon>
+                          যাচাইকৃত প্রোফাইল ও রেটিং
+                        </li>
+                        <li class="flex items-center gap-2 text-xs text-[#4A4035]">
+                          <iconify-icon icon="solar:check-circle-linear" width="16" height="16" style="color:#2E6B4F;"></iconify-icon>
+                          bKash/Nagad পেমেন্ট সমর্থন
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+
+                  <div class="sticky bottom-0 border-t border-[#E8DFCD] bg-[#FFFDF9] px-4 py-3">
+                    <button class="w-full min-h-12 rounded-2xl text-sm font-medium text-[#1B3A2F] shadow-[0_10px_30px_rgba(201,168,76,0.22)]" style="background:linear-gradient(180deg,#D6B663 0%,#C9A84C 100%);">
+                      সেশন বুক করুন
+                    </button>
+                  </div>
+                </div>
+                <p class="text-center text-xs text-[#6C6257] mt-3">স্ক্রিন ৪ · আইনজীবী খুঁজুন ও বুকিং</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="mb-10 sm:mb-14">
+        <div class="flex items-end justify-between gap-4 mb-6">
+          <div>
+            <p class="text-xs uppercase tracking-[0.18em] text-[#7C746B]">মূল অভিজ্ঞতা</p>
+            <h3 class="reveal-text text-3xl sm:text-4xl tracking-tight font-semibold text-[#1B3A2F] mt-2">একটি কাজ, এক স্ক্রিন, স্পষ্ট পরবর্তী পদক্ষেপ</h3>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-4">
+          <div class="rounded-3xl p-[1px]" style="background:linear-gradient(135deg,rgba(201,168,76,0.7),rgba(27,58,47,0.12));">
+            <div class="rounded-3xl bg-[#FFFDF9] p-5 h-full">
+              <div class="h-11 w-11 rounded-2xl bg-[#E1F5EE] flex items-center justify-center">
+                <iconify-icon icon="solar:chat-round-call-linear" width="22" height="22" style="color:#085041;"></iconify-icon>
+              </div>
+              <h4 class="text-lg font-medium text-[#1B3A2F] mt-4">বাংলা আইনি চ্যাট</h4>
+              <p class="text-sm leading-7 text-[#4A4035] mt-2">ভয়েস বা টেক্সটে সমস্যা বলুন। উত্তর পাবেন সহজ বাংলা, আইনের নাম, আর কী করতে হবে তার সংক্ষিপ্ত নির্দেশনা।</p>
+            </div>
+          </div>
+
+          <div class="rounded-3xl p-[1px]" style="background:linear-gradient(135deg,rgba(201,168,76,0.7),rgba(27,58,47,0.12));">
+            <div class="rounded-3xl bg-[#FFFDF9] p-5 h-full">
+              <div class="h-11 w-11 rounded-2xl bg-[#FAEEDA] flex items-center justify-center">
+                <iconify-icon icon="solar:document-add-linear" width="22" height="22" style="color:#633806;"></iconify-icon>
+              </div>
+              <h4 class="text-lg font-medium text-[#1B3A2F] mt-4">দলিল তৈরি</h4>
+              <p class="text-sm leading-7 text-[#4A4035] mt-2">ভাড়ার চুক্তিপত্র, হলফনামা, আইনি নোটিশসহ প্রয়োজনীয় দলিল প্রশ্নের উত্তরের ভিত্তিতে তৈরি হবে।</p>
+            </div>
+          </div>
+
+          <div class="rounded-3xl p-[1px]" style="background:linear-gradient(135deg,rgba(201,168,76,0.7),rgba(27,58,47,0.12));">
+            <div class="rounded-3xl bg-[#FFFDF9] p-5 h-full">
+              <div class="h-11 w-11 rounded-2xl bg-[#E6F1FB] flex items-center justify-center">
+                <iconify-icon icon="solar:scanner-linear" width="22" height="22" style="color:#0C447C;"></iconify-icon>
+              </div>
+              <h4 class="text-lg font-medium text-[#1B3A2F] mt-4">দলিল স্ক্যান ব্যাখ্যা</h4>
+              <p class="text-sm leading-7 text-[#4A4035] mt-2">কঠিন আইনি কাগজকেও সহজ ভাষায় বুঝিয়ে দেয়, জরুরি কি না বলে, আর মূল তারিখ আলাদা করে দেখায়।</p>
+            </div>
+          </div>
+
+          <div class="rounded-3xl p-[1px]" style="background:linear-gradient(135deg,rgba(201,168,76,0.7),rgba(27,58,47,0.12));">
+            <div class="rounded-3xl bg-[#FFFDF9] p-5 h-full">
+              <div class="h-11 w-11 rounded-2xl bg-[#FAECE7] flex items-center justify-center">
+                <iconify-icon icon="solar:user-hands-linear" width="22" height="22" style="color:#712B13;"></iconify-icon>
+              </div>
+              <h4 class="text-lg font-medium text-[#1B3A2F] mt-4">উকিল বুকিং</h4>
+              <p class="text-sm leading-7 text-[#4A4035] mt-2">বিশেষজ্ঞ, যাচাইকৃত আইনজীবী ফিল্টার করে বেছে নিন, রেটিং দেখুন, সেশন ফি জেনে সরাসরি বুক করুন।</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="mb-10 sm:mb-14">
+        <div class="grid grid-cols-1 lg:grid-cols-[1fr_1.1fr] gap-6 items-start">
+          <div class="rounded-[2rem] p-[1px]" style="background:linear-gradient(135deg,rgba(201,168,76,0.65),rgba(27,58,47,0.1));">
+            <div class="rounded-[2rem] bg-[#FFFDF9] p-6 sm:p-7">
+              <p class="text-xs uppercase tracking-[0.18em] text-[#7C746B]">বিশ্বাস ও ব্যবহারযোগ্যতা</p>
+              <h3 class="reveal-text text-3xl sm:text-4xl tracking-tight font-semibold text-[#1B3A2F] mt-3">যাদের জন্য বানানো</h3>
+              <div class="mt-5 space-y-4">
+                <div class="flex items-start gap-3">
+                  <div class="mt-1 h-9 w-9 rounded-xl bg-[#E1F5EE] flex items-center justify-center">
+                    <iconify-icon icon="solar:users-group-rounded-linear" width="18" height="18" style="color:#085041;"></iconify-icon>
+                  </div>
+                  <div>
+                    <p class="text-sm font-medium text-[#1B3A2F]">বাংলাভাষী সাধারণ মানুষ</p>
+                    <p class="text-xs leading-6 text-[#4A4035] mt-1">যারা আইনজীবীর ভাষা নয়, নিজের ভাষায় সমস্যা বুঝতে চান।</p>
+                  </div>
+                </div>
+                <div class="flex items-start gap-3">
+                  <div class="mt-1 h-9 w-9 rounded-xl bg-[#FAEEDA] flex items-center justify-center">
+                    <iconify-icon icon="solar:volume-loud-linear" width="18" height="18" style="color:#633806;"></iconify-icon>
+                  </div>
+                  <div>
+                    <p class="text-sm font-medium text-[#1B3A2F]">কম-পড়া বা ভয়েস-প্রথম ব্যবহারকারী</p>
+                    <p class="text-xs leading-6 text-[#4A4035] mt-1">উত্তর শুনে বোঝার সুবিধা থাকায় এটি শুধু লেখাভিত্তিক নয়।</p>
+                  </div>
+                </div>
+                <div class="flex items-start gap-3">
+                  <div class="mt-1 h-9 w-9 rounded-xl bg-[#E6F1FB] flex items-center justify-center">
+                    <iconify-icon icon="solar:map-point-linear" width="18" height="18" style="color:#0C447C;"></iconify-icon>
+                  </div>
+                  <div>
+                    <p class="text-sm font-medium text-[#1B3A2F]">জেলা-উপজেলা পর্যায়ের মানুষ</p>
+                    <p class="text-xs leading-6 text-[#4A4035] mt-1">কোথায় যেতে হবে, কী কাগজ লাগবে, কী আগে করতে হবে — মোবাইলেই স্পষ্ট।</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="rounded-[2rem] overflow-hidden border border-[#E8DFCD] bg-[#1B3A2F] relative min-h-[24rem]">
+            <img src="https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/c31dd008-598b-4fc9-b5c7-9c3e1d296d38_3840w.jpg" alt="ফয়সালা ব্যাকগ্রাউন্ড" class="absolute inset-0 h-full w-full object-cover opacity-25">
+            <div class="absolute inset-0" style="background:radial-gradient(circle at top right,rgba(201,168,76,0.24),transparent 35%),linear-gradient(180deg,rgba(27,58,47,0.15),rgba(27,58,47,0.92));"></div>
+            <div class="relative p-6 sm:p-7 h-full flex flex-col justify-between">
+              <div>
+                <p class="text-xs uppercase tracking-[0.18em] text-[#D9C58C]">কেন আলাদা</p>
+                <h3 class="reveal-text text-3xl sm:text-4xl tracking-tight font-semibold text-[#F7F4EE] mt-3">বিজ্ঞাপনী প্রতিশ্রুতি নয়, কাজের মোবাইল অভিজ্ঞতা</h3>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-6">
+                <div class="rounded-2xl bg-white/8 border border-white/10 p-4 backdrop-blur">
+                  <p class="text-sm font-medium text-white">অতিরিক্ত জটিলতা নেই</p>
+                  <p class="text-xs leading-6 text-[#E8E0CF] mt-1">প্রতিটি স্ক্রিনে একটি মূল কাজ রাখা হয়েছে।</p>
+                </div>
+                <div class="rounded-2xl bg-white/8 border border-white/10 p-4 backdrop-blur">
+                  <p class="text-sm font-medium text-white">জরুরি অবস্থার সংকেত</p>
+                  <p class="text-xs leading-6 text-[#E8E0CF] mt-1">সব দলিল একই নয় — কোথায় দ্রুত ব্যবস্থা প্রয়োজন তা আলাদা দেখায়।</p>
+                </div>
+                <div class="rounded-2xl bg-white/8 border border-white/10 p-4 backdrop-blur">
+                  <p class="text-sm font-medium text-white">বাংলাদেশকেন্দ্রিক</p>
+                  <p class="text-xs leading-6 text-[#E8E0CF] mt-1">স্থানীয় প্রক্রিয়া, আইন, ফি ও দিকনির্দেশের ওপর ভিত্তি করে।</p>
+                </div>
+                <div class="rounded-2xl bg-white/8 border border-white/10 p-4 backdrop-blur">
+                  <p class="text-sm font-medium text-white">কর্মপন্থা-ভিত্তিক</p>
+                  <p class="text-xs leading-6 text-[#E8E0CF] mt-1">শুধু ব্যাখ্যা নয় — এরপর কী করবেন তাও দেখায়।</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="pb-8">
+        <div class="rounded-[2rem] p-[1px]" style="background:linear-gradient(135deg,rgba(201,168,76,0.7),rgba(27,58,47,0.14));">
+          <div class="rounded-[2rem] bg-[#FFFDF9] p-6 sm:p-7">
+            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-5">
+              <div>
+                <p class="text-xs uppercase tracking-[0.18em] text-[#7C746B]">পরবর্তী ধাপ</p>
+                <h3 class="reveal-text text-3xl sm:text-4xl tracking-tight font-semibold text-[#1B3A2F] mt-2">ফয়সালা দিয়ে আইনকে মানুষের ভাষায় আনুন</h3>
+                <p class="text-sm leading-7 text-[#4A4035] mt-3 max-w-2xl">
+                  এই অভিজ্ঞতাটি একটি মোবাইল পণ্যের জন্য তৈরি — যেখানে মানুষ দ্রুত বুঝবে, সঠিক সিদ্ধান্ত নেবে, আর প্রয়োজন হলে সাথে সাথেই ব্যবস্থা নিতে পারবে।
+                </p>
+              </div>
+              <div class="flex flex-wrap gap-3">
+                <a href="#screens" class="inline-flex items-center justify-center min-h-11 rounded-2xl px-5 py-3 text-sm font-medium text-[#1B3A2F]" style="background:linear-gradient(180deg,#D6B663 0%,#C9A84C 100%);">
+                  স্ক্রিনে ফিরে যান
+                </a>
+                <a href="#features" class="inline-flex items-center justify-center min-h-11 rounded-2xl border px-5 py-3 text-sm font-medium bg-white text-[#1B3A2F]" style="border-image:linear-gradient(135deg,rgba(27,58,47,0.28),rgba(201,168,76,0.45)) 1;">
+                  ফিচারগুলো দেখুন
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      if (window.gsap && window.ScrollTrigger) {
+        gsap.registerPlugin(ScrollTrigger);
+        document.querySelectorAll('.reveal-text').forEach(function (el) {
+          const words = el.textContent.trim().split(' ');
+          el.innerHTML = words.map(function(word){
+            return '<span style="display:inline-block; overflow:hidden; vertical-align:top; margin-right:0.18em;"><span class="reveal-word" style="display:inline-block; transform:translateY(110%); opacity:0.1;">' + word + '</span></span>';
+          }).join('');
+          gsap.to(el.querySelectorAll('.reveal-word'), {
+            y: 0,
+            opacity: 1,
+            duration: 0.8,
+            ease: 'power3.out',
+            stagger: 0.05,
+            scrollTrigger: {
+              trigger: el,
+              start: 'top 82%'
+            }
+          });
+        });
+      }
+    });
+  </script>
+</body>
+</html>
